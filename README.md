@@ -58,3 +58,13 @@ Run all unit, Robolectric Compose UI, break, and stress tests locally with:
 - `DataAndAudioCoverageTest`: Progression enums, daily seed calendar, all 8 bounty metrics, legacy skin ID normalization, Room migrations (`1→2→3` and `2→3`), and audio/music engine safety.
 - `GameStressAndBreakTest`: Non-finite/extreme delta & viewport fuzzing, 25 FPS lag-spike anti-tunneling, invalid-phase & 100× restart leak checks, 10,000-frame Turbo marathon, 3,000-frame Eco-mode endurance, concurrent music toggling, and 500-run Room DB stress testing.
 - `ExampleRobolectricTest`: End-to-end Jetpack Compose UI navigation, Daily Run launch, Hangar tabs, Records, Pause/Retry/Menu modals, and compact layout bounds verification.
+
+## CI / CD (GitHub Actions)
+
+- **Continuous Integration (`.github/workflows/ci.yml`)**: Runs automatically on pushes and pull requests to `main`/`master`, executing all 31 unit/Robolectric/break/stress tests, Android Lint, and building a downloadable Debug APK artifact along with test and lint reports.
+- **Release Deployment (`.github/workflows/release.yml`)**: Triggered by pushing a version tag (e.g., `git tag v1.0.0 && git push origin v1.0.0`) or manually via *Actions → Android Release CD*. Gates on tests and lint, then publishes a GitHub Release with attached artifacts.
+  - To enable signed release **APK + AAB** builds, add these repository secrets under *Settings → Secrets and variables → Actions*:
+    - `KEYSTORE_BASE64`: Base64-encoded `.jks` upload keystore (alias `upload`)
+    - `STORE_PASSWORD`: Keystore password
+    - `KEY_PASSWORD`: Key password
+  - Without signing secrets configured, the workflow falls back to publishing a prerelease with the Debug APK.
