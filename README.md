@@ -37,7 +37,7 @@
 
 - **Min SDK**: 24 (Android 7.0)
 - **Target / Compile SDK**: 36
-- **Java / Kotlin**: JDK 11+
+- **Java / Kotlin**: JDK 21 (required for Android SDK 36 & Robolectric tests)
 - **Offline Ready**: No API keys, accounts, or network permissions required.
 
 Build a debug APK locally with:
