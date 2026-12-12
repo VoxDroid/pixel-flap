@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Pixel Flap</string>
+    <string name="title_main">PIXEL FLAP</string>
+    <string name="subtitle_overdrive">16-BIT SKY ODYSSEY</string>
+    <string name="action_play">PLAY</string>
+    <string name="action_daily_run">DAILY RUN</string>
+    <string name="action_hangar">HANGAR</string>
+    <string name="action_records">RECORDS</string>
+    <string name="action_retry">PLAY AGAIN</string>
+    <string name="action_menu">MAIN MENU</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_dash">DASH</string>
+    <string name="action_dive">DIVE</string>
+    <string name="action_back">BACK</string>
+    <string name="label_best">BEST</string>
+    <string name="label_score">SCORE</string>
+    <string name="label_bgm">BGM</string>
+    <string name="label_sfx">SFX</string>
+    <string name="label_eco">ECO</string>
+    <string name="label_hangar_title">HANGAR</string>
+    <string name="label_records_title">RECORDS</string>
+    <string name="label_game_over">RUN COMPLETE</string>
+    <string name="label_new_best">NEW BEST!</string>
+    <string name="label_paused">PAUSED</string>
+    <string name="label_equipped">EQUIPPED</string>
+    <string name="label_equip">EQUIP</string>
+    <string name="tab_chassis">CHASSIS</string>
+    <string name="tab_workshop">WORKSHOP</string>
+    <string name="tab_bounties">BOUNTIES</string>
+    <string name="hint_controls">TAP FLAP • SWIPE RIGHT DASH • SWIPE DOWN DIVE</string>
+    <string name="records_empty">NO RUNS YET. TAP PLAY TO TAKE FLIGHT!</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Flap",
+  "description": "Offline 16-bit arcade flyer with living biomes, Dive-Slam bounce pads, tracking boss battles, chiptune music, Daily Seeded Runs, and unlockable birds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
